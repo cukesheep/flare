@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/Users/cukesheep/flare/build",
+  "command": "/usr/bin/clang++ -DFMT_SHARED -DGL_SILENCE_DEPRECATION=1 -I/Users/cukesheep/flare/plugins/glad/include -I/Users/cukesheep/flare/plugins/stb_image -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -isystem /opt/homebrew/include -g -std=c++20 -arch arm64 -mmacosx-version-min=10.13 -o CMakeFiles/flare.dir/src/main.cpp.o -c /Users/cukesheep/flare/src/main.cpp",
+  "file": "/Users/cukesheep/flare/src/main.cpp",
+  "output": "CMakeFiles/flare.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/cukesheep/flare/build",
+  "command": "/usr/bin/clang++ -DFMT_SHARED -DGL_SILENCE_DEPRECATION=1 -I/Users/cukesheep/flare/plugins/glad/include -I/Users/cukesheep/flare/plugins/stb_image -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -isystem /opt/homebrew/include -g -std=c++20 -arch arm64 -mmacosx-version-min=10.13 -o CMakeFiles/flare.dir/src/shader_manager/shader.cpp.o -c /Users/cukesheep/flare/src/shader_manager/shader.cpp",
+  "file": "/Users/cukesheep/flare/src/shader_manager/shader.cpp",
+  "output": "CMakeFiles/flare.dir/src/shader_manager/shader.cpp.o"
+},
+{
+  "directory": "/Users/cukesheep/flare/build",
+  "command": "/usr/bin/clang++ -DFMT_SHARED -DGL_SILENCE_DEPRECATION=1 -I/Users/cukesheep/flare/plugins/glad/include -I/Users/cukesheep/flare/plugins/stb_image -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -isystem /opt/homebrew/include -g -std=c++20 -arch arm64 -mmacosx-version-min=10.13 -o CMakeFiles/flare.dir/src/texture_manager/texture.cpp.o -c /Users/cukesheep/flare/src/texture_manager/texture.cpp",
+  "file": "/Users/cukesheep/flare/src/texture_manager/texture.cpp",
+  "output": "CMakeFiles/flare.dir/src/texture_manager/texture.cpp.o"
+},
+{
+  "directory": "/Users/cukesheep/flare/build/plugins/glad",
+  "command": "/usr/bin/clang  -I/Users/cukesheep/flare/plugins/glad/include -g -arch arm64 -mmacosx-version-min=10.13 -o CMakeFiles/glad.dir/src/glad.c.o -c /Users/cukesheep/flare/plugins/glad/src/glad.c",
+  "file": "/Users/cukesheep/flare/plugins/glad/src/glad.c",
+  "output": "plugins/glad/CMakeFiles/glad.dir/src/glad.c.o"
+},
+{
+  "directory": "/Users/cukesheep/flare/build/plugins/stb_image",
+  "command": "/usr/bin/clang++  -I/Users/cukesheep/flare/plugins/stb_image -g -std=c++20 -arch arm64 -mmacosx-version-min=10.13 -o CMakeFiles/stb_image.dir/stb_image.cpp.o -c /Users/cukesheep/flare/plugins/stb_image/stb_image.cpp",
+  "file": "/Users/cukesheep/flare/plugins/stb_image/stb_image.cpp",
+  "output": "plugins/stb_image/CMakeFiles/stb_image.dir/stb_image.cpp.o"
+}
+]
