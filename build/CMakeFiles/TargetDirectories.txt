@@ -1,0 +1,9 @@
+/Users/cukesheep/flare/build/CMakeFiles/flare.dir
+/Users/cukesheep/flare/build/CMakeFiles/edit_cache.dir
+/Users/cukesheep/flare/build/CMakeFiles/rebuild_cache.dir
+/Users/cukesheep/flare/build/plugins/glad/CMakeFiles/glad.dir
+/Users/cukesheep/flare/build/plugins/glad/CMakeFiles/edit_cache.dir
+/Users/cukesheep/flare/build/plugins/glad/CMakeFiles/rebuild_cache.dir
+/Users/cukesheep/flare/build/plugins/stb_image/CMakeFiles/stb_image.dir
+/Users/cukesheep/flare/build/plugins/stb_image/CMakeFiles/edit_cache.dir
+/Users/cukesheep/flare/build/plugins/stb_image/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C++ Launch",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${command:cmake.launchTargetPath}", // 更推荐的做法
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "MIMode": "lldb",
+            "miDebuggerPath": "/usr/local/bin/lldb-mi",
+            "environment": [
+                {
+                    "name": "OS_ACTIVITY_MODE",
+                    "value": "disable"
+                }
+            ],
+            "internalConsoleOptions": "openOnSessionStart",
+            "externalConsole": false,
+            "logging": {
+                "moduleLoad": false,      // 不显示加载的dll/so
+                "exceptions": false,      // 不显示异常信息（但程序异常仍会终止）
+                "programOutput": true,    // 保留你的程序输出
+                "engineLogging": false,   // 关闭调试器引擎日志
+                "trace": false,           // 关闭详细跟踪
+                "traceResponse": false
+            }
+        }
+    ]
+}

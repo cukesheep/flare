@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/cukesheep/flare/build/cmake_install.cmake",
+		"/Users/cukesheep/flare/build/plugins/glad/cmake_install.cmake",
+		"/Users/cukesheep/flare/build/plugins/stb_image/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
